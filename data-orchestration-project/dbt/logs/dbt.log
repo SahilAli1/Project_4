@@ -1,0 +1,1468 @@
+[0m00:48:10.827360 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B52C2B3770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B529BB0410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B52E0FC690>]}
+
+
+============================== 00:48:10.842961 | 8b870cb3-3175-47fe-b7a9-1a06770f9e60 ==============================
+[0m00:48:10.842961 [info ] [MainThread]: Running with dbt=1.10.9
+[0m00:48:10.845682 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt run', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'empty': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'D:\\data-orchestration-project\\dbt\\logs', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': 'D:\\data-orchestration-project\\dbt'}
+[0m00:48:12.001929 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Credentials in profile "default", target "dev" invalid: 'port' is a required property
+[0m00:48:12.007017 [debug] [MainThread]: Command `dbt run` failed at 00:48:12.006434 after 1.85 seconds
+[0m00:48:12.008539 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B52E4483E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B52E432C30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B52E194160>]}
+[0m00:48:12.010700 [debug] [MainThread]: Flushing usage events
+[0m00:48:14.362880 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:50:46.841447 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F64DBB3770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F64B5B0410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F64F9FC690>]}
+
+
+============================== 00:50:46.857454 | 67fe95d0-1bf5-4ce0-94fc-a21c49f9faa8 ==============================
+[0m00:50:46.857454 [info ] [MainThread]: Running with dbt=1.10.9
+[0m00:50:46.859219 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt debug', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'printer_width': '80', 'quiet': 'False', 'empty': 'None', 'indirect_selection': 'eager', 'log_path': 'D:\\data-orchestration-project\\dbt\\logs', 'profiles_dir': 'D:\\data-orchestration-project\\dbt', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m00:50:47.408818 [info ] [MainThread]: dbt version: 1.10.9
+[0m00:50:47.410377 [info ] [MainThread]: python version: 3.13.7
+[0m00:50:47.411553 [info ] [MainThread]: python path: C:\Users\sahil\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe
+[0m00:50:47.412653 [info ] [MainThread]: os info: Windows-11-10.0.22621-SP0
+[0m00:50:47.618694 [info ] [MainThread]: Using profiles dir at D:\data-orchestration-project\dbt
+[0m00:50:47.620346 [info ] [MainThread]: Using profiles.yml file at D:\data-orchestration-project\dbt\profiles.yml
+[0m00:50:47.621627 [info ] [MainThread]: Using dbt_project.yml file at D:\data-orchestration-project\dbt\dbt_project.yml
+[0m00:50:47.929708 [info ] [MainThread]: Configuration:
+[0m00:50:47.931298 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m00:50:47.932353 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m00:50:47.933338 [info ] [MainThread]: Required dependencies:
+[0m00:50:47.934420 [debug] [MainThread]: Executing "git --help"
+[0m00:50:48.064148 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:50:48.065504 [debug] [MainThread]: STDERR: "b''"
+[0m00:50:48.066711 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:50:48.068157 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m00:50:48.069247 [info ] [MainThread]: [31m1 check failed:[0m
+[0m00:50:48.070318 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "default", target "dev" invalid: 'port' is a required property
+
+
+[0m00:50:48.073036 [debug] [MainThread]: Command `dbt debug` failed at 00:50:48.072667 after 1.69 seconds
+[0m00:50:48.074434 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F64E4BAEA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F650022B10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F64FC97020>]}
+[0m00:50:48.075681 [debug] [MainThread]: Flushing usage events
+[0m00:50:50.526599 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:53:07.655844 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C26CA7770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C244B0410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C28AFC690>]}
+
+
+============================== 00:53:07.667947 | f9964707-c4bc-42f6-a5f4-3d9dcc2d1c17 ==============================
+[0m00:53:07.667947 [info ] [MainThread]: Running with dbt=1.10.9
+[0m00:53:07.669885 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt debug', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'None', 'printer_width': '80', 'quiet': 'False', 'log_path': 'D:\\data-orchestration-project\\dbt\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'D:\\data-orchestration-project\\dbt'}
+[0m00:53:07.720832 [info ] [MainThread]: dbt version: 1.10.9
+[0m00:53:07.722450 [info ] [MainThread]: python version: 3.13.7
+[0m00:53:07.723548 [info ] [MainThread]: python path: C:\Users\sahil\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe
+[0m00:53:07.724857 [info ] [MainThread]: os info: Windows-11-10.0.22621-SP0
+[0m00:53:07.884089 [info ] [MainThread]: Using profiles dir at D:\data-orchestration-project\dbt
+[0m00:53:07.885503 [info ] [MainThread]: Using profiles.yml file at D:\data-orchestration-project\dbt\profiles.yml
+[0m00:53:07.887037 [info ] [MainThread]: Using dbt_project.yml file at D:\data-orchestration-project\dbt\dbt_project.yml
+[0m00:53:07.920165 [info ] [MainThread]: adapter type: postgres
+[0m00:53:07.921524 [info ] [MainThread]: adapter version: 1.9.0
+[0m00:53:08.261073 [info ] [MainThread]: Configuration:
+[0m00:53:08.262725 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:53:08.264414 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m00:53:08.265950 [info ] [MainThread]: Required dependencies:
+[0m00:53:08.267381 [debug] [MainThread]: Executing "git --help"
+[0m00:53:08.380227 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:53:08.381893 [debug] [MainThread]: STDERR: "b''"
+[0m00:53:08.382848 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:53:08.383845 [info ] [MainThread]: Connection:
+[0m00:53:08.384936 [info ] [MainThread]:   host: localhost
+[0m00:53:08.386022 [info ] [MainThread]:   port: 5433
+[0m00:53:08.387188 [info ] [MainThread]:   user: airflow
+[0m00:53:08.388138 [info ] [MainThread]:   database: airflow
+[0m00:53:08.389348 [info ] [MainThread]:   schema: public
+[0m00:53:08.390466 [info ] [MainThread]:   connect_timeout: 10
+[0m00:53:08.391344 [info ] [MainThread]:   role: None
+[0m00:53:08.392415 [info ] [MainThread]:   search_path: None
+[0m00:53:08.393194 [info ] [MainThread]:   keepalives_idle: 0
+[0m00:53:08.393957 [info ] [MainThread]:   sslmode: None
+[0m00:53:08.394727 [info ] [MainThread]:   sslcert: None
+[0m00:53:08.395580 [info ] [MainThread]:   sslkey: None
+[0m00:53:08.396361 [info ] [MainThread]:   sslrootcert: None
+[0m00:53:08.397125 [info ] [MainThread]:   application_name: dbt
+[0m00:53:08.397863 [info ] [MainThread]:   retries: 1
+[0m00:53:08.399061 [info ] [MainThread]: Registered adapter: postgres=1.9.0
+[0m00:53:09.822711 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m00:53:16.522565 [debug] [MainThread]: Using postgres connection "debug"
+[0m00:53:16.523487 [debug] [MainThread]: On debug: select 1 as id
+[0m00:53:16.524225 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:53:16.791244 [debug] [MainThread]: SQL status: SELECT 1 in 0.267 seconds
+[0m00:53:16.793605 [debug] [MainThread]: On debug: Close
+[0m00:53:16.794640 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m00:53:16.795965 [info ] [MainThread]: [32mAll checks passed![0m
+[0m00:53:16.799103 [debug] [MainThread]: Command `dbt debug` succeeded at 00:53:16.798613 after 9.58 seconds
+[0m00:53:16.799950 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:53:16.801201 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C28F37360>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C2954C950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024C28B978A0>]}
+[0m00:53:16.802449 [debug] [MainThread]: Flushing usage events
+[0m00:53:18.797384 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:53:27.525322 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022B0C6B3770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022B09FB0410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022B0E4FC690>]}
+
+
+============================== 00:53:27.535769 | 5c99e6b0-3788-4806-acce-9b970c638719 ==============================
+[0m00:53:27.535769 [info ] [MainThread]: Running with dbt=1.10.9
+[0m00:53:27.537472 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt run', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'False', 'printer_width': '80', 'quiet': 'False', 'indirect_selection': 'eager', 'log_path': 'D:\\data-orchestration-project\\dbt\\logs', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': 'D:\\data-orchestration-project\\dbt'}
+[0m00:53:28.422440 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '5c99e6b0-3788-4806-acce-9b970c638719', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022B0CE456E0>]}
+[0m00:53:28.623624 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '5c99e6b0-3788-4806-acce-9b970c638719', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022B0E15BCE0>]}
+[0m00:53:28.626385 [info ] [MainThread]: Registered adapter: postgres=1.9.0
+[0m00:53:29.604406 [debug] [MainThread]: checksum: 6543b8b248ceda473ef0d611849d5d909085b6b714afa9b515e9635faea7af23, vars: {}, profile: , target: , version: 1.10.9
+[0m00:53:29.608168 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m00:53:29.609722 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '5c99e6b0-3788-4806-acce-9b970c638719', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022B0EC5D250>]}
+[0m00:53:35.598657 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '5c99e6b0-3788-4806-acce-9b970c638719', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022B0E404410>]}
+[0m00:53:35.945606 [debug] [MainThread]: Wrote artifact WritableManifest to D:\data-orchestration-project\dbt\target\manifest.json
+[0m00:53:35.986908 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\data-orchestration-project\dbt\target\semantic_manifest.json
+[0m00:53:36.267561 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '5c99e6b0-3788-4806-acce-9b970c638719', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022B0EFDF150>]}
+[0m00:53:36.269111 [info ] [MainThread]: Found 1 model, 434 macros
+[0m00:53:36.270671 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '5c99e6b0-3788-4806-acce-9b970c638719', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022B0EDEFAD0>]}
+[0m00:53:36.304295 [info ] [MainThread]: 
+[0m00:53:36.305916 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m00:53:36.307437 [info ] [MainThread]: 
+[0m00:53:36.309320 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m00:53:36.311343 [debug] [ThreadPool]: Acquiring new postgres connection 'list_airflow'
+[0m00:53:36.537867 [debug] [ThreadPool]: Using postgres connection "list_airflow"
+[0m00:53:36.538798 [debug] [ThreadPool]: On list_airflow: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "list_airflow"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m00:53:36.539562 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m00:53:36.665950 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.126 seconds
+[0m00:53:36.669815 [debug] [ThreadPool]: On list_airflow: Close
+[0m00:53:36.673729 [debug] [ThreadPool]: Acquiring new postgres connection 'list_airflow_public'
+[0m00:53:36.687337 [debug] [ThreadPool]: Using postgres connection "list_airflow_public"
+[0m00:53:36.688242 [debug] [ThreadPool]: On list_airflow_public: BEGIN
+[0m00:53:36.689230 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m00:53:36.746494 [debug] [ThreadPool]: SQL status: BEGIN in 0.057 seconds
+[0m00:53:36.747318 [debug] [ThreadPool]: Using postgres connection "list_airflow_public"
+[0m00:53:36.747978 [debug] [ThreadPool]: On list_airflow_public: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "list_airflow_public"} */
+select
+      'airflow' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'airflow' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'airflow' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m00:53:36.821963 [debug] [ThreadPool]: SQL status: SELECT 42 in 0.073 seconds
+[0m00:53:36.826437 [debug] [ThreadPool]: On list_airflow_public: ROLLBACK
+[0m00:53:36.829242 [debug] [ThreadPool]: On list_airflow_public: Close
+[0m00:53:36.862260 [debug] [MainThread]: Using postgres connection "master"
+[0m00:53:36.863479 [debug] [MainThread]: On master: BEGIN
+[0m00:53:36.864533 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:53:36.923270 [debug] [MainThread]: SQL status: BEGIN in 0.059 seconds
+[0m00:53:36.924028 [debug] [MainThread]: Using postgres connection "master"
+[0m00:53:36.924765 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "master"} */
+with relation as (
+        select
+            pg_rewrite.ev_class as class,
+            pg_rewrite.oid as id
+        from pg_rewrite
+    ),
+    class as (
+        select
+            oid as id,
+            relname as name,
+            relnamespace as schema,
+            relkind as kind
+        from pg_class
+    ),
+    dependency as (
+        select distinct
+            pg_depend.objid as id,
+            pg_depend.refobjid as ref
+        from pg_depend
+    ),
+    schema as (
+        select
+            pg_namespace.oid as id,
+            pg_namespace.nspname as name
+        from pg_namespace
+        where nspname != 'information_schema' and nspname not like 'pg\_%'
+    ),
+    referenced as (
+        select
+            relation.id AS id,
+            referenced_class.name ,
+            referenced_class.schema ,
+            referenced_class.kind
+        from relation
+        join class as referenced_class on relation.class=referenced_class.id
+        where referenced_class.kind in ('r', 'v', 'm')
+    ),
+    relationships as (
+        select
+            referenced.name as referenced_name,
+            referenced.schema as referenced_schema_id,
+            dependent_class.name as dependent_name,
+            dependent_class.schema as dependent_schema_id,
+            referenced.kind as kind
+        from referenced
+        join dependency on referenced.id=dependency.id
+        join class as dependent_class on dependency.ref=dependent_class.id
+        where
+            (referenced.name != dependent_class.name or
+             referenced.schema != dependent_class.schema)
+    )
+
+    select
+        referenced_schema.name as referenced_schema,
+        relationships.referenced_name as referenced_name,
+        dependent_schema.name as dependent_schema,
+        relationships.dependent_name as dependent_name
+    from relationships
+    join schema as dependent_schema on relationships.dependent_schema_id=dependent_schema.id
+    join schema as referenced_schema on relationships.referenced_schema_id=referenced_schema.id
+    group by referenced_schema, referenced_name, dependent_schema, dependent_name
+    order by referenced_schema, referenced_name, dependent_schema, dependent_name;
+[0m00:53:36.989053 [debug] [MainThread]: SQL status: SELECT 0 in 0.063 seconds
+[0m00:53:36.991081 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '5c99e6b0-3788-4806-acce-9b970c638719', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022B0EF43950>]}
+[0m00:53:36.991816 [debug] [MainThread]: On master: ROLLBACK
+[0m00:53:36.993865 [debug] [MainThread]: Using postgres connection "master"
+[0m00:53:36.994519 [debug] [MainThread]: On master: BEGIN
+[0m00:53:36.997634 [debug] [MainThread]: SQL status: BEGIN in 0.003 seconds
+[0m00:53:36.998332 [debug] [MainThread]: On master: COMMIT
+[0m00:53:36.998868 [debug] [MainThread]: Using postgres connection "master"
+[0m00:53:36.999357 [debug] [MainThread]: On master: COMMIT
+[0m00:53:37.001429 [debug] [MainThread]: SQL status: COMMIT in 0.001 seconds
+[0m00:53:37.002440 [debug] [MainThread]: On master: Close
+[0m00:53:37.017973 [debug] [Thread-1 (]: Began running node model.data_project.transformation
+[0m00:53:37.019347 [info ] [Thread-1 (]: 1 of 1 START sql view model public.transformation .............................. [RUN]
+[0m00:53:37.020866 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.data_project.transformation'
+[0m00:53:37.021610 [debug] [Thread-1 (]: Began compiling node model.data_project.transformation
+[0m00:53:37.035445 [debug] [Thread-1 (]: Writing injected SQL for node "model.data_project.transformation"
+[0m00:53:37.040408 [debug] [Thread-1 (]: Began executing node model.data_project.transformation
+[0m00:53:37.161353 [debug] [Thread-1 (]: Writing runtime sql for node "model.data_project.transformation"
+[0m00:53:37.167073 [debug] [Thread-1 (]: Using postgres connection "model.data_project.transformation"
+[0m00:53:37.168528 [debug] [Thread-1 (]: On model.data_project.transformation: BEGIN
+[0m00:53:37.169803 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m00:53:37.219286 [debug] [Thread-1 (]: SQL status: BEGIN in 0.049 seconds
+[0m00:53:37.220326 [debug] [Thread-1 (]: Using postgres connection "model.data_project.transformation"
+[0m00:53:37.221204 [debug] [Thread-1 (]: On model.data_project.transformation: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "node_id": "model.data_project.transformation"} */
+
+  create view "airflow"."public"."transformation__dbt_tmp"
+    
+    
+  as (
+    SELECT * FROM raw_data;
+  );
+[0m00:53:37.228655 [debug] [Thread-1 (]: Postgres adapter: Postgres error: syntax error at or near ";"
+LINE 7:     SELECT * FROM raw_data;
+                                  ^
+
+[0m00:53:37.229690 [debug] [Thread-1 (]: On model.data_project.transformation: ROLLBACK
+[0m00:53:37.232673 [debug] [Thread-1 (]: On model.data_project.transformation: Close
+[0m00:53:37.548861 [debug] [Thread-1 (]: Database Error in model transformation (models\transformation.sql)
+  syntax error at or near ";"
+  LINE 7:     SELECT * FROM raw_data;
+                                    ^
+  compiled code at target\run\data_project\models\transformation.sql
+[0m00:53:37.569885 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '5c99e6b0-3788-4806-acce-9b970c638719', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022B0F4BE780>]}
+[0m00:53:37.572319 [error] [Thread-1 (]: 1 of 1 ERROR creating sql view model public.transformation ..................... [[31mERROR[0m in 0.53s]
+[0m00:53:37.574756 [debug] [Thread-1 (]: Finished running node model.data_project.transformation
+[0m00:53:37.576329 [debug] [Thread-4 (]: Marking all children of 'model.data_project.transformation' to be skipped because of status 'error'.  Reason: Database Error in model transformation (models\transformation.sql)
+  syntax error at or near ";"
+  LINE 7:     SELECT * FROM raw_data;
+                                    ^
+  compiled code at target\run\data_project\models\transformation.sql.
+[0m00:53:37.580830 [debug] [MainThread]: Using postgres connection "master"
+[0m00:53:37.581964 [debug] [MainThread]: On master: BEGIN
+[0m00:53:37.582951 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m00:53:37.623746 [debug] [MainThread]: SQL status: BEGIN in 0.041 seconds
+[0m00:53:37.624555 [debug] [MainThread]: On master: COMMIT
+[0m00:53:37.625203 [debug] [MainThread]: Using postgres connection "master"
+[0m00:53:37.625763 [debug] [MainThread]: On master: COMMIT
+[0m00:53:37.628056 [debug] [MainThread]: SQL status: COMMIT in 0.002 seconds
+[0m00:53:37.628744 [debug] [MainThread]: On master: Close
+[0m00:53:37.629633 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m00:53:37.630415 [debug] [MainThread]: Connection 'list_airflow' was properly closed.
+[0m00:53:37.630952 [debug] [MainThread]: Connection 'list_airflow_public' was properly closed.
+[0m00:53:37.631443 [debug] [MainThread]: Connection 'model.data_project.transformation' was properly closed.
+[0m00:53:37.631995 [info ] [MainThread]: 
+[0m00:53:37.633074 [info ] [MainThread]: Finished running 1 view model in 0 hours 0 minutes and 1.32 seconds (1.32s).
+[0m00:53:37.635339 [debug] [MainThread]: Command end result
+[0m00:53:37.689727 [debug] [MainThread]: Wrote artifact WritableManifest to D:\data-orchestration-project\dbt\target\manifest.json
+[0m00:53:37.696425 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\data-orchestration-project\dbt\target\semantic_manifest.json
+[0m00:53:37.713062 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\data-orchestration-project\dbt\target\run_results.json
+[0m00:53:37.714334 [info ] [MainThread]: 
+[0m00:53:37.716184 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m00:53:37.717713 [info ] [MainThread]: 
+[0m00:53:37.719871 [error] [MainThread]: [31mFailure in model transformation (models\transformation.sql)[0m
+[0m00:53:37.721999 [error] [MainThread]:   Database Error in model transformation (models\transformation.sql)
+  syntax error at or near ";"
+  LINE 7:     SELECT * FROM raw_data;
+                                    ^
+  compiled code at target\run\data_project\models\transformation.sql
+[0m00:53:37.724213 [info ] [MainThread]: 
+[0m00:53:37.726748 [info ] [MainThread]:   compiled code at target\compiled\data_project\models\transformation.sql
+[0m00:53:37.728335 [info ] [MainThread]: 
+[0m00:53:37.730195 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=1
+[0m00:53:37.734238 [debug] [MainThread]: Command `dbt run` failed at 00:53:37.733874 after 10.55 seconds
+[0m00:53:37.735226 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022B0F4931B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022B0F594E60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022B0EE7CED0>]}
+[0m00:53:37.736174 [debug] [MainThread]: Flushing usage events
+[0m00:53:40.712045 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:55:23.810939 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9A85A7770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9A5FB0410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9AA3FC690>]}
+
+
+============================== 00:55:23.825331 | a7a7f76a-f69d-4d7d-8f66-6a95037626a6 ==============================
+[0m00:55:23.825331 [info ] [MainThread]: Running with dbt=1.10.9
+[0m00:55:23.827179 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt run', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'False', 'use_experimental_parser': 'False', 'quiet': 'False', 'printer_width': '80', 'log_path': 'D:\\data-orchestration-project\\dbt\\logs', 'indirect_selection': 'eager', 'profiles_dir': 'D:\\data-orchestration-project\\dbt', 'static_parser': 'True', 'write_json': 'True'}
+[0m00:55:24.492208 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'a7a7f76a-f69d-4d7d-8f66-6a95037626a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9A8F456E0>]}
+[0m00:55:24.661423 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'a7a7f76a-f69d-4d7d-8f66-6a95037626a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9AA25FCE0>]}
+[0m00:55:24.664316 [info ] [MainThread]: Registered adapter: postgres=1.9.0
+[0m00:55:25.457553 [debug] [MainThread]: checksum: 6543b8b248ceda473ef0d611849d5d909085b6b714afa9b515e9635faea7af23, vars: {}, profile: , target: , version: 1.10.9
+[0m00:55:25.993788 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m00:55:25.995239 [debug] [MainThread]: Partial parsing: updated file: data_project://models\transformation.sql
+[0m00:55:26.670459 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'a7a7f76a-f69d-4d7d-8f66-6a95037626a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9AAD5DD50>]}
+[0m00:55:26.822282 [debug] [MainThread]: Wrote artifact WritableManifest to D:\data-orchestration-project\dbt\target\manifest.json
+[0m00:55:26.828943 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\data-orchestration-project\dbt\target\semantic_manifest.json
+[0m00:55:26.911278 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'a7a7f76a-f69d-4d7d-8f66-6a95037626a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9AAD634D0>]}
+[0m00:55:26.912934 [info ] [MainThread]: Found 1 model, 434 macros
+[0m00:55:26.914723 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'a7a7f76a-f69d-4d7d-8f66-6a95037626a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9AB2DB770>]}
+[0m00:55:26.922524 [info ] [MainThread]: 
+[0m00:55:26.924309 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m00:55:26.925972 [info ] [MainThread]: 
+[0m00:55:26.928619 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m00:55:26.932761 [debug] [ThreadPool]: Acquiring new postgres connection 'list_airflow'
+[0m00:55:27.177580 [debug] [ThreadPool]: Using postgres connection "list_airflow"
+[0m00:55:27.178544 [debug] [ThreadPool]: On list_airflow: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "list_airflow"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m00:55:27.179289 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m00:55:27.399635 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.220 seconds
+[0m00:55:27.404318 [debug] [ThreadPool]: On list_airflow: Close
+[0m00:55:27.409761 [debug] [ThreadPool]: Acquiring new postgres connection 'list_airflow_public'
+[0m00:55:27.430030 [debug] [ThreadPool]: Using postgres connection "list_airflow_public"
+[0m00:55:27.431745 [debug] [ThreadPool]: On list_airflow_public: BEGIN
+[0m00:55:27.432967 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m00:55:27.499331 [debug] [ThreadPool]: SQL status: BEGIN in 0.066 seconds
+[0m00:55:27.500656 [debug] [ThreadPool]: Using postgres connection "list_airflow_public"
+[0m00:55:27.501868 [debug] [ThreadPool]: On list_airflow_public: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "list_airflow_public"} */
+select
+      'airflow' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'airflow' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'airflow' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m00:55:27.531667 [debug] [ThreadPool]: SQL status: SELECT 42 in 0.028 seconds
+[0m00:55:27.538311 [debug] [ThreadPool]: On list_airflow_public: ROLLBACK
+[0m00:55:27.542334 [debug] [ThreadPool]: On list_airflow_public: Close
+[0m00:55:27.594353 [debug] [MainThread]: Using postgres connection "master"
+[0m00:55:27.595980 [debug] [MainThread]: On master: BEGIN
+[0m00:55:27.597210 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:55:27.670797 [debug] [MainThread]: SQL status: BEGIN in 0.073 seconds
+[0m00:55:27.672234 [debug] [MainThread]: Using postgres connection "master"
+[0m00:55:27.673655 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "master"} */
+with relation as (
+        select
+            pg_rewrite.ev_class as class,
+            pg_rewrite.oid as id
+        from pg_rewrite
+    ),
+    class as (
+        select
+            oid as id,
+            relname as name,
+            relnamespace as schema,
+            relkind as kind
+        from pg_class
+    ),
+    dependency as (
+        select distinct
+            pg_depend.objid as id,
+            pg_depend.refobjid as ref
+        from pg_depend
+    ),
+    schema as (
+        select
+            pg_namespace.oid as id,
+            pg_namespace.nspname as name
+        from pg_namespace
+        where nspname != 'information_schema' and nspname not like 'pg\_%'
+    ),
+    referenced as (
+        select
+            relation.id AS id,
+            referenced_class.name ,
+            referenced_class.schema ,
+            referenced_class.kind
+        from relation
+        join class as referenced_class on relation.class=referenced_class.id
+        where referenced_class.kind in ('r', 'v', 'm')
+    ),
+    relationships as (
+        select
+            referenced.name as referenced_name,
+            referenced.schema as referenced_schema_id,
+            dependent_class.name as dependent_name,
+            dependent_class.schema as dependent_schema_id,
+            referenced.kind as kind
+        from referenced
+        join dependency on referenced.id=dependency.id
+        join class as dependent_class on dependency.ref=dependent_class.id
+        where
+            (referenced.name != dependent_class.name or
+             referenced.schema != dependent_class.schema)
+    )
+
+    select
+        referenced_schema.name as referenced_schema,
+        relationships.referenced_name as referenced_name,
+        dependent_schema.name as dependent_schema,
+        relationships.dependent_name as dependent_name
+    from relationships
+    join schema as dependent_schema on relationships.dependent_schema_id=dependent_schema.id
+    join schema as referenced_schema on relationships.referenced_schema_id=referenced_schema.id
+    group by referenced_schema, referenced_name, dependent_schema, dependent_name
+    order by referenced_schema, referenced_name, dependent_schema, dependent_name;
+[0m00:55:27.747701 [debug] [MainThread]: SQL status: SELECT 0 in 0.073 seconds
+[0m00:55:27.751758 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'a7a7f76a-f69d-4d7d-8f66-6a95037626a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9AB775E60>]}
+[0m00:55:27.753199 [debug] [MainThread]: On master: ROLLBACK
+[0m00:55:27.756790 [debug] [MainThread]: Using postgres connection "master"
+[0m00:55:27.757916 [debug] [MainThread]: On master: BEGIN
+[0m00:55:27.763650 [debug] [MainThread]: SQL status: BEGIN in 0.005 seconds
+[0m00:55:27.764863 [debug] [MainThread]: On master: COMMIT
+[0m00:55:27.765895 [debug] [MainThread]: Using postgres connection "master"
+[0m00:55:27.766866 [debug] [MainThread]: On master: COMMIT
+[0m00:55:27.770351 [debug] [MainThread]: SQL status: COMMIT in 0.002 seconds
+[0m00:55:27.771533 [debug] [MainThread]: On master: Close
+[0m00:55:27.788782 [debug] [Thread-1 (]: Began running node model.data_project.transformation
+[0m00:55:27.790556 [info ] [Thread-1 (]: 1 of 1 START sql view model public.transformation .............................. [RUN]
+[0m00:55:27.792859 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.data_project.transformation'
+[0m00:55:27.794639 [debug] [Thread-1 (]: Began compiling node model.data_project.transformation
+[0m00:55:27.817331 [debug] [Thread-1 (]: Writing injected SQL for node "model.data_project.transformation"
+[0m00:55:27.819868 [debug] [Thread-1 (]: Began executing node model.data_project.transformation
+[0m00:55:28.023207 [debug] [Thread-1 (]: Writing runtime sql for node "model.data_project.transformation"
+[0m00:55:28.025312 [debug] [Thread-1 (]: Using postgres connection "model.data_project.transformation"
+[0m00:55:28.026430 [debug] [Thread-1 (]: On model.data_project.transformation: BEGIN
+[0m00:55:28.027349 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m00:55:28.082908 [debug] [Thread-1 (]: SQL status: BEGIN in 0.055 seconds
+[0m00:55:28.084227 [debug] [Thread-1 (]: Using postgres connection "model.data_project.transformation"
+[0m00:55:28.085328 [debug] [Thread-1 (]: On model.data_project.transformation: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "node_id": "model.data_project.transformation"} */
+
+  create view "airflow"."public"."transformation__dbt_tmp"
+    
+    
+  as (
+    SELECT * FROM raw_data
+  );
+[0m00:55:28.096261 [debug] [Thread-1 (]: Postgres adapter: Postgres error: relation "raw_data" does not exist
+LINE 7:     SELECT * FROM raw_data
+                          ^
+
+[0m00:55:28.097735 [debug] [Thread-1 (]: On model.data_project.transformation: ROLLBACK
+[0m00:55:28.102019 [debug] [Thread-1 (]: On model.data_project.transformation: Close
+[0m00:55:28.144157 [debug] [Thread-1 (]: Database Error in model transformation (models\transformation.sql)
+  relation "raw_data" does not exist
+  LINE 7:     SELECT * FROM raw_data
+                            ^
+  compiled code at target\run\data_project\models\transformation.sql
+[0m00:55:28.151094 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'a7a7f76a-f69d-4d7d-8f66-6a95037626a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9AB39D6D0>]}
+[0m00:55:28.153563 [error] [Thread-1 (]: 1 of 1 ERROR creating sql view model public.transformation ..................... [[31mERROR[0m in 0.35s]
+[0m00:55:28.156332 [debug] [Thread-1 (]: Finished running node model.data_project.transformation
+[0m00:55:28.158783 [debug] [Thread-4 (]: Marking all children of 'model.data_project.transformation' to be skipped because of status 'error'.  Reason: Database Error in model transformation (models\transformation.sql)
+  relation "raw_data" does not exist
+  LINE 7:     SELECT * FROM raw_data
+                            ^
+  compiled code at target\run\data_project\models\transformation.sql.
+[0m00:55:28.165732 [debug] [MainThread]: Using postgres connection "master"
+[0m00:55:28.166998 [debug] [MainThread]: On master: BEGIN
+[0m00:55:28.168075 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m00:55:28.235463 [debug] [MainThread]: SQL status: BEGIN in 0.067 seconds
+[0m00:55:28.237024 [debug] [MainThread]: On master: COMMIT
+[0m00:55:28.238223 [debug] [MainThread]: Using postgres connection "master"
+[0m00:55:28.239384 [debug] [MainThread]: On master: COMMIT
+[0m00:55:28.243279 [debug] [MainThread]: SQL status: COMMIT in 0.003 seconds
+[0m00:55:28.244634 [debug] [MainThread]: On master: Close
+[0m00:55:28.246327 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m00:55:28.247745 [debug] [MainThread]: Connection 'list_airflow' was properly closed.
+[0m00:55:28.248791 [debug] [MainThread]: Connection 'list_airflow_public' was properly closed.
+[0m00:55:28.249778 [debug] [MainThread]: Connection 'model.data_project.transformation' was properly closed.
+[0m00:55:28.250907 [info ] [MainThread]: 
+[0m00:55:28.253040 [info ] [MainThread]: Finished running 1 view model in 0 hours 0 minutes and 1.32 seconds (1.32s).
+[0m00:55:28.256748 [debug] [MainThread]: Command end result
+[0m00:55:28.325743 [debug] [MainThread]: Wrote artifact WritableManifest to D:\data-orchestration-project\dbt\target\manifest.json
+[0m00:55:28.334369 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\data-orchestration-project\dbt\target\semantic_manifest.json
+[0m00:55:28.356766 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\data-orchestration-project\dbt\target\run_results.json
+[0m00:55:28.358453 [info ] [MainThread]: 
+[0m00:55:28.360805 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m00:55:28.363584 [info ] [MainThread]: 
+[0m00:55:28.366251 [error] [MainThread]: [31mFailure in model transformation (models\transformation.sql)[0m
+[0m00:55:28.368386 [error] [MainThread]:   Database Error in model transformation (models\transformation.sql)
+  relation "raw_data" does not exist
+  LINE 7:     SELECT * FROM raw_data
+                            ^
+  compiled code at target\run\data_project\models\transformation.sql
+[0m00:55:28.370297 [info ] [MainThread]: 
+[0m00:55:28.372130 [info ] [MainThread]:   compiled code at target\compiled\data_project\models\transformation.sql
+[0m00:55:28.373646 [info ] [MainThread]: 
+[0m00:55:28.375246 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=1
+[0m00:55:28.382141 [debug] [MainThread]: Command `dbt run` failed at 00:55:28.381012 after 4.97 seconds
+[0m00:55:28.384216 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9AB850AA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9AAFEC730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F9AAFEE2B0>]}
+[0m00:55:28.385466 [debug] [MainThread]: Flushing usage events
+[0m00:55:31.096468 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:59:18.394023 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026EE1AB3770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026EE03B0410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026EE38FC690>]}
+
+
+============================== 00:59:18.406170 | 73c59d11-60c4-4e93-945b-58a98feb6548 ==============================
+[0m00:59:18.406170 [info ] [MainThread]: Running with dbt=1.10.9
+[0m00:59:18.407713 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt seed', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'None', 'printer_width': '80', 'quiet': 'False', 'indirect_selection': 'eager', 'log_path': 'D:\\data-orchestration-project\\dbt\\logs', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': 'D:\\data-orchestration-project\\dbt'}
+[0m00:59:18.693164 [error] [MainThread]: Encountered an error:
+Runtime Error
+  at path []: Additional properties are not allowed ('seed' was unexpected)
+
+Error encountered in D:\data-orchestration-project\dbt\dbt_project.yml
+[0m00:59:18.695928 [debug] [MainThread]: Command `dbt seed` failed at 00:59:18.695610 after 0.65 seconds
+[0m00:59:18.697099 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026EE3C67490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026EE3CEF0B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026EE39A1590>]}
+[0m00:59:18.698188 [debug] [MainThread]: Flushing usage events
+[0m00:59:20.576727 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:00:41.176122 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD8A3B7770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD87DB0410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD8C1FC690>]}
+
+
+============================== 01:00:41.186903 | ef307a89-1b4c-4dec-9ea3-526f6df740eb ==============================
+[0m01:00:41.186903 [info ] [MainThread]: Running with dbt=1.10.9
+[0m01:00:41.188693 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt seed', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'printer_width': '80', 'log_path': 'D:\\data-orchestration-project\\dbt\\logs', 'indirect_selection': 'eager', 'profiles_dir': 'D:\\data-orchestration-project\\dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m01:00:41.812042 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ef307a89-1b4c-4dec-9ea3-526f6df740eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD8AD416E0>]}
+[0m01:00:41.988228 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'ef307a89-1b4c-4dec-9ea3-526f6df740eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD8C05FCE0>]}
+[0m01:00:41.991973 [info ] [MainThread]: Registered adapter: postgres=1.9.0
+[0m01:00:42.883133 [debug] [MainThread]: checksum: 6543b8b248ceda473ef0d611849d5d909085b6b714afa9b515e9635faea7af23, vars: {}, profile: , target: , version: 1.10.9
+[0m01:00:43.326368 [info ] [MainThread]: Unable to do partial parsing because a project config has changed
+[0m01:00:43.327657 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'ef307a89-1b4c-4dec-9ea3-526f6df740eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD8CB5FA50>]}
+[0m01:00:46.499488 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- seeds.data_project
+[0m01:00:46.511841 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'ef307a89-1b4c-4dec-9ea3-526f6df740eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD8CB63020>]}
+[0m01:00:46.649768 [debug] [MainThread]: Wrote artifact WritableManifest to D:\data-orchestration-project\dbt\target\manifest.json
+[0m01:00:46.659002 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\data-orchestration-project\dbt\target\semantic_manifest.json
+[0m01:00:46.767450 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'ef307a89-1b4c-4dec-9ea3-526f6df740eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD8D027E70>]}
+[0m01:00:46.768689 [info ] [MainThread]: Found 1 model, 434 macros
+[0m01:00:46.770028 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ef307a89-1b4c-4dec-9ea3-526f6df740eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD8D09FAD0>]}
+[0m01:00:46.776926 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m01:00:46.779563 [debug] [MainThread]: Command end result
+[0m01:00:46.826197 [debug] [MainThread]: Wrote artifact WritableManifest to D:\data-orchestration-project\dbt\target\manifest.json
+[0m01:00:46.832531 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\data-orchestration-project\dbt\target\semantic_manifest.json
+[0m01:00:46.841795 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\data-orchestration-project\dbt\target\run_results.json
+[0m01:00:46.843121 [info ] [MainThread]: 
+[0m01:00:46.844559 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m01:00:46.845573 [info ] [MainThread]: 
+[0m01:00:46.846928 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=0
+[0m01:00:46.850884 [debug] [MainThread]: Command `dbt seed` succeeded at 01:00:46.850293 after 6.00 seconds
+[0m01:00:46.851906 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD8C0E4E90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD8D040890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FD8D0409F0>]}
+[0m01:00:46.853179 [debug] [MainThread]: Flushing usage events
+[0m01:00:49.068157 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:01:48.938987 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000110202C3770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001101DBB0410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000110220FC690>]}
+
+
+============================== 01:01:48.949465 | 406e2548-f7be-4fcd-b4fb-fc9a39cd5499 ==============================
+[0m01:01:48.949465 [info ] [MainThread]: Running with dbt=1.10.9
+[0m01:01:48.951180 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt seed', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'log_cache_events': 'False', 'empty': 'None', 'indirect_selection': 'eager', 'log_path': 'D:\\data-orchestration-project\\dbt\\logs', 'profiles_dir': 'D:\\data-orchestration-project\\dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m01:01:49.486180 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '406e2548-f7be-4fcd-b4fb-fc9a39cd5499', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011020A416E0>]}
+[0m01:01:49.656696 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '406e2548-f7be-4fcd-b4fb-fc9a39cd5499', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011021D5BCE0>]}
+[0m01:01:49.659309 [info ] [MainThread]: Registered adapter: postgres=1.9.0
+[0m01:01:50.481913 [debug] [MainThread]: checksum: 6543b8b248ceda473ef0d611849d5d909085b6b714afa9b515e9635faea7af23, vars: {}, profile: , target: , version: 1.10.9
+[0m01:01:50.831460 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m01:01:50.832812 [debug] [MainThread]: Partial parsing: added file: data_project://data\Sheet__Raw_Data.csv
+[0m01:01:51.537740 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '406e2548-f7be-4fcd-b4fb-fc9a39cd5499', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011022861450>]}
+[0m01:01:51.718427 [debug] [MainThread]: Wrote artifact WritableManifest to D:\data-orchestration-project\dbt\target\manifest.json
+[0m01:01:51.725008 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\data-orchestration-project\dbt\target\semantic_manifest.json
+[0m01:01:51.797205 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '406e2548-f7be-4fcd-b4fb-fc9a39cd5499', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011022866E40>]}
+[0m01:01:51.798861 [info ] [MainThread]: Found 1 model, 1 seed, 434 macros
+[0m01:01:51.800654 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '406e2548-f7be-4fcd-b4fb-fc9a39cd5499', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011022E10750>]}
+[0m01:01:51.805474 [info ] [MainThread]: 
+[0m01:01:51.807045 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m01:01:51.809549 [info ] [MainThread]: 
+[0m01:01:51.812355 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m01:01:51.815814 [debug] [ThreadPool]: Acquiring new postgres connection 'list_airflow'
+[0m01:01:52.096087 [debug] [ThreadPool]: Using postgres connection "list_airflow"
+[0m01:01:52.097045 [debug] [ThreadPool]: On list_airflow: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "list_airflow"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m01:01:52.097800 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:01:52.250510 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.153 seconds
+[0m01:01:52.253728 [debug] [ThreadPool]: On list_airflow: Close
+[0m01:01:52.264857 [debug] [ThreadPool]: Acquiring new postgres connection 'list_airflow_public'
+[0m01:01:52.279568 [debug] [ThreadPool]: Using postgres connection "list_airflow_public"
+[0m01:01:52.280479 [debug] [ThreadPool]: On list_airflow_public: BEGIN
+[0m01:01:52.281270 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:01:52.341829 [debug] [ThreadPool]: SQL status: BEGIN in 0.060 seconds
+[0m01:01:52.342834 [debug] [ThreadPool]: Using postgres connection "list_airflow_public"
+[0m01:01:52.343657 [debug] [ThreadPool]: On list_airflow_public: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "list_airflow_public"} */
+select
+      'airflow' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'airflow' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'airflow' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m01:01:52.359329 [debug] [ThreadPool]: SQL status: SELECT 42 in 0.015 seconds
+[0m01:01:52.364074 [debug] [ThreadPool]: On list_airflow_public: ROLLBACK
+[0m01:01:52.366878 [debug] [ThreadPool]: On list_airflow_public: Close
+[0m01:01:52.413790 [debug] [MainThread]: Using postgres connection "master"
+[0m01:01:52.414963 [debug] [MainThread]: On master: BEGIN
+[0m01:01:52.416140 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m01:01:52.464628 [debug] [MainThread]: SQL status: BEGIN in 0.048 seconds
+[0m01:01:52.465597 [debug] [MainThread]: Using postgres connection "master"
+[0m01:01:52.466565 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "master"} */
+with relation as (
+        select
+            pg_rewrite.ev_class as class,
+            pg_rewrite.oid as id
+        from pg_rewrite
+    ),
+    class as (
+        select
+            oid as id,
+            relname as name,
+            relnamespace as schema,
+            relkind as kind
+        from pg_class
+    ),
+    dependency as (
+        select distinct
+            pg_depend.objid as id,
+            pg_depend.refobjid as ref
+        from pg_depend
+    ),
+    schema as (
+        select
+            pg_namespace.oid as id,
+            pg_namespace.nspname as name
+        from pg_namespace
+        where nspname != 'information_schema' and nspname not like 'pg\_%'
+    ),
+    referenced as (
+        select
+            relation.id AS id,
+            referenced_class.name ,
+            referenced_class.schema ,
+            referenced_class.kind
+        from relation
+        join class as referenced_class on relation.class=referenced_class.id
+        where referenced_class.kind in ('r', 'v', 'm')
+    ),
+    relationships as (
+        select
+            referenced.name as referenced_name,
+            referenced.schema as referenced_schema_id,
+            dependent_class.name as dependent_name,
+            dependent_class.schema as dependent_schema_id,
+            referenced.kind as kind
+        from referenced
+        join dependency on referenced.id=dependency.id
+        join class as dependent_class on dependency.ref=dependent_class.id
+        where
+            (referenced.name != dependent_class.name or
+             referenced.schema != dependent_class.schema)
+    )
+
+    select
+        referenced_schema.name as referenced_schema,
+        relationships.referenced_name as referenced_name,
+        dependent_schema.name as dependent_schema,
+        relationships.dependent_name as dependent_name
+    from relationships
+    join schema as dependent_schema on relationships.dependent_schema_id=dependent_schema.id
+    join schema as referenced_schema on relationships.referenced_schema_id=referenced_schema.id
+    group by referenced_schema, referenced_name, dependent_schema, dependent_name
+    order by referenced_schema, referenced_name, dependent_schema, dependent_name;
+[0m01:01:52.516602 [debug] [MainThread]: SQL status: SELECT 0 in 0.049 seconds
+[0m01:01:52.520875 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '406e2548-f7be-4fcd-b4fb-fc9a39cd5499', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011023275570>]}
+[0m01:01:52.522266 [debug] [MainThread]: On master: ROLLBACK
+[0m01:01:52.525085 [debug] [MainThread]: Using postgres connection "master"
+[0m01:01:52.525942 [debug] [MainThread]: On master: BEGIN
+[0m01:01:52.530133 [debug] [MainThread]: SQL status: BEGIN in 0.003 seconds
+[0m01:01:52.531093 [debug] [MainThread]: On master: COMMIT
+[0m01:01:52.531857 [debug] [MainThread]: Using postgres connection "master"
+[0m01:01:52.532580 [debug] [MainThread]: On master: COMMIT
+[0m01:01:52.535407 [debug] [MainThread]: SQL status: COMMIT in 0.002 seconds
+[0m01:01:52.536281 [debug] [MainThread]: On master: Close
+[0m01:01:52.549196 [debug] [Thread-1 (]: Began running node seed.data_project.Sheet__Raw_Data
+[0m01:01:52.550566 [info ] [Thread-1 (]: 1 of 1 START seed file public.Sheet__Raw_Data .................................. [RUN]
+[0m01:01:52.552303 [debug] [Thread-1 (]: Acquiring new postgres connection 'seed.data_project.Sheet__Raw_Data'
+[0m01:01:52.553369 [debug] [Thread-1 (]: Began compiling node seed.data_project.Sheet__Raw_Data
+[0m01:01:52.554401 [debug] [Thread-1 (]: Began executing node seed.data_project.Sheet__Raw_Data
+[0m01:01:53.500221 [debug] [Thread-1 (]: Using postgres connection "seed.data_project.Sheet__Raw_Data"
+[0m01:01:53.501317 [debug] [Thread-1 (]: On seed.data_project.Sheet__Raw_Data: BEGIN
+[0m01:01:53.502208 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m01:01:53.552434 [debug] [Thread-1 (]: SQL status: BEGIN in 0.050 seconds
+[0m01:01:53.553154 [debug] [Thread-1 (]: Using postgres connection "seed.data_project.Sheet__Raw_Data"
+[0m01:01:53.553758 [debug] [Thread-1 (]: On seed.data_project.Sheet__Raw_Data: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "node_id": "seed.data_project.Sheet__Raw_Data"} */
+
+    create table "airflow"."public"."Sheet__Raw_Data" (inc_business_service text,inc_category text,inc_number text,inc_priority text,inc_sla_due text,inc_sys_created_on timestamp without time zone,inc_resolved_at timestamp without time zone,inc_assigned_to text,inc_state text,inc_cmdb_ci text,inc_caller_id text,inc_short_description text,inc_assignment_group text,inc_close_code text,inc_close_notes text)
+  
+[0m01:01:53.611867 [debug] [Thread-1 (]: SQL status: CREATE TABLE in 0.057 seconds
+[0m01:02:15.809085 [debug] [Thread-1 (]: Using postgres connection "seed.data_project.Sheet__Raw_Data"
+[0m01:02:15.810228 [debug] [Thread-1 (]: On seed.data_project.Sheet__Raw_Data: 
+          insert into "airflow"."public"."Sheet__Raw_Data" (inc_business_service, inc_category, inc_number, inc_priority, inc_sla_due, inc_sys_created_on, inc_resolved_at, inc_assigned_to, inc_state, inc_cmdb_ci, inc_caller_id, inc_short_description, inc_assignment_group, inc_close_code, inc_close_notes) values
+          (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s),...
+[0m01:02:16.338139 [debug] [Thread-1 (]: SQL status: INSERT 0 4999 in 0.527 seconds
+[0m01:02:16.354260 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.data_project.Sheet__Raw_Data"
+[0m01:02:16.736281 [debug] [Thread-1 (]: On seed.data_project.Sheet__Raw_Data: COMMIT
+[0m01:02:16.737849 [debug] [Thread-1 (]: Using postgres connection "seed.data_project.Sheet__Raw_Data"
+[0m01:02:16.739186 [debug] [Thread-1 (]: On seed.data_project.Sheet__Raw_Data: COMMIT
+[0m01:02:16.748421 [debug] [Thread-1 (]: SQL status: COMMIT in 0.008 seconds
+[0m01:02:16.755304 [debug] [Thread-1 (]: On seed.data_project.Sheet__Raw_Data: Close
+[0m01:02:16.765747 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '406e2548-f7be-4fcd-b4fb-fc9a39cd5499', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011023769F10>]}
+[0m01:02:16.768430 [info ] [Thread-1 (]: 1 of 1 OK loaded seed file public.Sheet__Raw_Data .............................. [[32mINSERT 4999[0m in 24.21s]
+[0m01:02:16.771804 [debug] [Thread-1 (]: Finished running node seed.data_project.Sheet__Raw_Data
+[0m01:02:16.776656 [debug] [MainThread]: Using postgres connection "master"
+[0m01:02:16.778147 [debug] [MainThread]: On master: BEGIN
+[0m01:02:16.779616 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m01:02:16.855645 [debug] [MainThread]: SQL status: BEGIN in 0.076 seconds
+[0m01:02:16.857017 [debug] [MainThread]: On master: COMMIT
+[0m01:02:16.858163 [debug] [MainThread]: Using postgres connection "master"
+[0m01:02:16.859327 [debug] [MainThread]: On master: COMMIT
+[0m01:02:16.862981 [debug] [MainThread]: SQL status: COMMIT in 0.003 seconds
+[0m01:02:16.864270 [debug] [MainThread]: On master: Close
+[0m01:02:16.865967 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m01:02:16.868109 [debug] [MainThread]: Connection 'list_airflow' was properly closed.
+[0m01:02:16.869245 [debug] [MainThread]: Connection 'list_airflow_public' was properly closed.
+[0m01:02:16.870411 [debug] [MainThread]: Connection 'seed.data_project.Sheet__Raw_Data' was properly closed.
+[0m01:02:16.871865 [info ] [MainThread]: 
+[0m01:02:16.874134 [info ] [MainThread]: Finished running 1 seed in 0 hours 0 minutes and 25.06 seconds (25.06s).
+[0m01:02:16.879015 [debug] [MainThread]: Command end result
+[0m01:02:16.988920 [debug] [MainThread]: Wrote artifact WritableManifest to D:\data-orchestration-project\dbt\target\manifest.json
+[0m01:02:16.996047 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\data-orchestration-project\dbt\target\semantic_manifest.json
+[0m01:02:17.024570 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\data-orchestration-project\dbt\target\run_results.json
+[0m01:02:17.025808 [info ] [MainThread]: 
+[0m01:02:17.050444 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m01:02:17.063717 [info ] [MainThread]: 
+[0m01:02:17.065295 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m01:02:17.069224 [debug] [MainThread]: Command `dbt seed` succeeded at 01:02:17.068623 after 28.42 seconds
+[0m01:02:17.070473 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000110229F71D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011023A87070>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000011023A86FD0>]}
+[0m01:02:17.071938 [debug] [MainThread]: Flushing usage events
+[0m01:02:19.303229 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:04:44.597425 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021B1A5B3770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021B190B0410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021B1C3FC690>]}
+
+
+============================== 01:04:44.608331 | dd561063-83ae-4c9a-9c0a-ce8a3ac65eb2 ==============================
+[0m01:04:44.608331 [info ] [MainThread]: Running with dbt=1.10.9
+[0m01:04:44.610062 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt run', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'False', 'quiet': 'False', 'use_experimental_parser': 'False', 'printer_width': '80', 'indirect_selection': 'eager', 'log_path': 'D:\\data-orchestration-project\\dbt\\logs', 'profiles_dir': 'D:\\data-orchestration-project\\dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m01:04:45.170920 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'dd561063-83ae-4c9a-9c0a-ce8a3ac65eb2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021B1AF416E0>]}
+[0m01:04:45.357882 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'dd561063-83ae-4c9a-9c0a-ce8a3ac65eb2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021B1C25BCE0>]}
+[0m01:04:45.360483 [info ] [MainThread]: Registered adapter: postgres=1.9.0
+[0m01:04:46.243684 [debug] [MainThread]: checksum: 6543b8b248ceda473ef0d611849d5d909085b6b714afa9b515e9635faea7af23, vars: {}, profile: , target: , version: 1.10.9
+[0m01:04:46.701758 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m01:04:46.703235 [debug] [MainThread]: Partial parsing: updated file: data_project://models\transformation.sql
+[0m01:04:47.243154 [error] [MainThread]: Encountered an error:
+Compilation Error
+  Model 'model.data_project.transformation' (models\transformation.sql) depends on a node named 'raw_data' which was not found
+[0m01:04:47.246608 [debug] [MainThread]: Command `dbt run` failed at 01:04:47.246174 after 2.98 seconds
+[0m01:04:47.247757 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021B1CD5D550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021B1CD5E950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021B1CE6F6B0>]}
+[0m01:04:47.248802 [debug] [MainThread]: Flushing usage events
+[0m01:04:49.829698 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:06:13.532575 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C74CB3770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C725B0410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C76AFC690>]}
+
+
+============================== 01:06:13.543107 | 54f7626a-9cfb-4da4-ac95-bd2f5830f584 ==============================
+[0m01:06:13.543107 [info ] [MainThread]: Running with dbt=1.10.9
+[0m01:06:13.544864 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt run', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'empty': 'False', 'printer_width': '80', 'indirect_selection': 'eager', 'log_path': 'D:\\data-orchestration-project\\dbt\\logs', 'profiles_dir': 'D:\\data-orchestration-project\\dbt', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m01:06:14.103646 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '54f7626a-9cfb-4da4-ac95-bd2f5830f584', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C754416E0>]}
+[0m01:06:14.280109 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '54f7626a-9cfb-4da4-ac95-bd2f5830f584', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C7675BCE0>]}
+[0m01:06:14.282815 [info ] [MainThread]: Registered adapter: postgres=1.9.0
+[0m01:06:15.142031 [debug] [MainThread]: checksum: 6543b8b248ceda473ef0d611849d5d909085b6b714afa9b515e9635faea7af23, vars: {}, profile: , target: , version: 1.10.9
+[0m01:06:15.555578 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m01:06:15.556924 [debug] [MainThread]: Partial parsing: updated file: data_project://models\transformation.sql
+[0m01:06:16.108325 [error] [MainThread]: Encountered an error:
+Compilation Error
+  Model 'model.data_project.transformation' (models\transformation.sql) depends on a node named 'sheet_raw_data' which was not found
+[0m01:06:16.111350 [debug] [MainThread]: Command `dbt run` failed at 01:06:16.110958 after 2.92 seconds
+[0m01:06:16.112422 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C7707D550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C7707E950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C7746F6B0>]}
+[0m01:06:16.113454 [debug] [MainThread]: Flushing usage events
+[0m01:06:18.201084 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:07:33.567150 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D0A2CB7770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D0A15B0410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D0A4AFC690>]}
+
+
+============================== 01:07:33.575767 | d15f27b7-681b-4d8a-8acb-c9e74bb32c5d ==============================
+[0m01:07:33.575767 [info ] [MainThread]: Running with dbt=1.10.9
+[0m01:07:33.577148 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt ls --resource-type seed', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'log_cache_events': 'False', 'quiet': 'False', 'use_experimental_parser': 'False', 'log_path': 'D:\\data-orchestration-project\\dbt\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'D:\\data-orchestration-project\\dbt'}
+[0m01:07:33.953305 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'd15f27b7-681b-4d8a-8acb-c9e74bb32c5d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D0A34496E0>]}
+[0m01:07:34.075023 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'd15f27b7-681b-4d8a-8acb-c9e74bb32c5d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D0A475FDF0>]}
+[0m01:07:34.076855 [info ] [MainThread]: Registered adapter: postgres=1.9.0
+[0m01:07:34.705549 [debug] [MainThread]: checksum: 6543b8b248ceda473ef0d611849d5d909085b6b714afa9b515e9635faea7af23, vars: {}, profile: , target: , version: 1.10.9
+[0m01:07:35.008243 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m01:07:35.009583 [debug] [MainThread]: Partial parsing: updated file: data_project://models\transformation.sql
+[0m01:07:35.508882 [error] [MainThread]: Encountered an error:
+Compilation Error
+  Model 'model.data_project.transformation' (models\transformation.sql) depends on a node named 'sheet_raw_data' which was not found
+[0m01:07:35.511155 [debug] [MainThread]: Command `dbt ls` failed at 01:07:35.510882 after 2.21 seconds
+[0m01:07:35.511932 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D0A5261550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D0A5262950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D0A53736B0>]}
+[0m01:07:35.512813 [debug] [MainThread]: Flushing usage events
+[0m01:07:37.419872 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:10:04.094903 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223E4EC3770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223E26B0410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223E6CFC690>]}
+
+
+============================== 01:10:04.106143 | 84350185-4199-453b-b8f7-d4d44bdaf913 ==============================
+[0m01:10:04.106143 [info ] [MainThread]: Running with dbt=1.10.9
+[0m01:10:04.108335 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt seed', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'quiet': 'False', 'printer_width': '80', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'D:\\data-orchestration-project\\dbt\\logs', 'profiles_dir': 'D:\\data-orchestration-project\\dbt', 'static_parser': 'True', 'write_json': 'True'}
+[0m01:10:04.694204 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '84350185-4199-453b-b8f7-d4d44bdaf913', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223E56416E0>]}
+[0m01:10:04.906224 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '84350185-4199-453b-b8f7-d4d44bdaf913', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223E695BCE0>]}
+[0m01:10:04.909896 [info ] [MainThread]: Registered adapter: postgres=1.9.0
+[0m01:10:05.412917 [debug] [MainThread]: checksum: 6543b8b248ceda473ef0d611849d5d909085b6b714afa9b515e9635faea7af23, vars: {}, profile: , target: , version: 1.10.9
+[0m01:10:05.767844 [debug] [MainThread]: Partial parsing enabled: 1 files deleted, 1 files added, 1 files changed.
+[0m01:10:05.769121 [debug] [MainThread]: Partial parsing: added file: data_project://data\raw_data.csv
+[0m01:10:05.769907 [debug] [MainThread]: Partial parsing: deleted file: data_project://data\Sheet__Raw_Data.csv
+[0m01:10:05.770885 [debug] [MainThread]: Partial parsing: updated file: data_project://models\transformation.sql
+[0m01:10:06.918632 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '84350185-4199-453b-b8f7-d4d44bdaf913', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223E7463850>]}
+[0m01:10:07.098424 [debug] [MainThread]: Wrote artifact WritableManifest to D:\data-orchestration-project\dbt\target\manifest.json
+[0m01:10:07.110423 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\data-orchestration-project\dbt\target\semantic_manifest.json
+[0m01:10:07.236620 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '84350185-4199-453b-b8f7-d4d44bdaf913', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223E755F6B0>]}
+[0m01:10:07.238096 [info ] [MainThread]: Found 1 model, 1 seed, 434 macros
+[0m01:10:07.239753 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '84350185-4199-453b-b8f7-d4d44bdaf913', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223E7929390>]}
+[0m01:10:07.361304 [info ] [MainThread]: 
+[0m01:10:07.362964 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m01:10:07.364421 [info ] [MainThread]: 
+[0m01:10:07.366109 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m01:10:07.368682 [debug] [ThreadPool]: Acquiring new postgres connection 'list_airflow'
+[0m01:10:07.673889 [debug] [ThreadPool]: Using postgres connection "list_airflow"
+[0m01:10:07.675280 [debug] [ThreadPool]: On list_airflow: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "list_airflow"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m01:10:07.676471 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:10:07.895880 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.219 seconds
+[0m01:10:07.899135 [debug] [ThreadPool]: On list_airflow: Close
+[0m01:10:07.912205 [debug] [ThreadPool]: Acquiring new postgres connection 'list_airflow_public'
+[0m01:10:07.925998 [debug] [ThreadPool]: Using postgres connection "list_airflow_public"
+[0m01:10:07.926899 [debug] [ThreadPool]: On list_airflow_public: BEGIN
+[0m01:10:07.927622 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:10:07.987091 [debug] [ThreadPool]: SQL status: BEGIN in 0.059 seconds
+[0m01:10:07.988287 [debug] [ThreadPool]: Using postgres connection "list_airflow_public"
+[0m01:10:07.989182 [debug] [ThreadPool]: On list_airflow_public: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "list_airflow_public"} */
+select
+      'airflow' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'airflow' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'airflow' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m01:10:08.010073 [debug] [ThreadPool]: SQL status: SELECT 43 in 0.020 seconds
+[0m01:10:08.014453 [debug] [ThreadPool]: On list_airflow_public: ROLLBACK
+[0m01:10:08.017129 [debug] [ThreadPool]: On list_airflow_public: Close
+[0m01:10:08.044556 [debug] [MainThread]: Using postgres connection "master"
+[0m01:10:08.046198 [debug] [MainThread]: On master: BEGIN
+[0m01:10:08.047103 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m01:10:08.094695 [debug] [MainThread]: SQL status: BEGIN in 0.047 seconds
+[0m01:10:08.095638 [debug] [MainThread]: Using postgres connection "master"
+[0m01:10:08.096582 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "master"} */
+with relation as (
+        select
+            pg_rewrite.ev_class as class,
+            pg_rewrite.oid as id
+        from pg_rewrite
+    ),
+    class as (
+        select
+            oid as id,
+            relname as name,
+            relnamespace as schema,
+            relkind as kind
+        from pg_class
+    ),
+    dependency as (
+        select distinct
+            pg_depend.objid as id,
+            pg_depend.refobjid as ref
+        from pg_depend
+    ),
+    schema as (
+        select
+            pg_namespace.oid as id,
+            pg_namespace.nspname as name
+        from pg_namespace
+        where nspname != 'information_schema' and nspname not like 'pg\_%'
+    ),
+    referenced as (
+        select
+            relation.id AS id,
+            referenced_class.name ,
+            referenced_class.schema ,
+            referenced_class.kind
+        from relation
+        join class as referenced_class on relation.class=referenced_class.id
+        where referenced_class.kind in ('r', 'v', 'm')
+    ),
+    relationships as (
+        select
+            referenced.name as referenced_name,
+            referenced.schema as referenced_schema_id,
+            dependent_class.name as dependent_name,
+            dependent_class.schema as dependent_schema_id,
+            referenced.kind as kind
+        from referenced
+        join dependency on referenced.id=dependency.id
+        join class as dependent_class on dependency.ref=dependent_class.id
+        where
+            (referenced.name != dependent_class.name or
+             referenced.schema != dependent_class.schema)
+    )
+
+    select
+        referenced_schema.name as referenced_schema,
+        relationships.referenced_name as referenced_name,
+        dependent_schema.name as dependent_schema,
+        relationships.dependent_name as dependent_name
+    from relationships
+    join schema as dependent_schema on relationships.dependent_schema_id=dependent_schema.id
+    join schema as referenced_schema on relationships.referenced_schema_id=referenced_schema.id
+    group by referenced_schema, referenced_name, dependent_schema, dependent_name
+    order by referenced_schema, referenced_name, dependent_schema, dependent_name;
+[0m01:10:08.153085 [debug] [MainThread]: SQL status: SELECT 0 in 0.055 seconds
+[0m01:10:08.156180 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '84350185-4199-453b-b8f7-d4d44bdaf913', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223E7E3B380>]}
+[0m01:10:08.157586 [debug] [MainThread]: On master: ROLLBACK
+[0m01:10:08.160426 [debug] [MainThread]: Using postgres connection "master"
+[0m01:10:08.161311 [debug] [MainThread]: On master: BEGIN
+[0m01:10:08.165453 [debug] [MainThread]: SQL status: BEGIN in 0.003 seconds
+[0m01:10:08.166258 [debug] [MainThread]: On master: COMMIT
+[0m01:10:08.167023 [debug] [MainThread]: Using postgres connection "master"
+[0m01:10:08.167740 [debug] [MainThread]: On master: COMMIT
+[0m01:10:08.170361 [debug] [MainThread]: SQL status: COMMIT in 0.002 seconds
+[0m01:10:08.171223 [debug] [MainThread]: On master: Close
+[0m01:10:08.190340 [debug] [Thread-1 (]: Began running node seed.data_project.raw_data
+[0m01:10:08.191784 [info ] [Thread-1 (]: 1 of 1 START seed file public.raw_data ......................................... [RUN]
+[0m01:10:08.193616 [debug] [Thread-1 (]: Acquiring new postgres connection 'seed.data_project.raw_data'
+[0m01:10:08.194620 [debug] [Thread-1 (]: Began compiling node seed.data_project.raw_data
+[0m01:10:08.195642 [debug] [Thread-1 (]: Began executing node seed.data_project.raw_data
+[0m01:10:08.931314 [debug] [Thread-1 (]: Using postgres connection "seed.data_project.raw_data"
+[0m01:10:08.932390 [debug] [Thread-1 (]: On seed.data_project.raw_data: BEGIN
+[0m01:10:08.933266 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m01:10:08.990832 [debug] [Thread-1 (]: SQL status: BEGIN in 0.058 seconds
+[0m01:10:08.991813 [debug] [Thread-1 (]: Using postgres connection "seed.data_project.raw_data"
+[0m01:10:08.992749 [debug] [Thread-1 (]: On seed.data_project.raw_data: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "node_id": "seed.data_project.raw_data"} */
+
+    create table "airflow"."public"."raw_data" (inc_business_service text,inc_category text,inc_number text,inc_priority text,inc_sla_due text,inc_sys_created_on timestamp without time zone,inc_resolved_at timestamp without time zone,inc_assigned_to text,inc_state text,inc_cmdb_ci text,inc_caller_id text,inc_short_description text,inc_assignment_group text,inc_close_code text,inc_close_notes text)
+  
+[0m01:10:09.039368 [debug] [Thread-1 (]: SQL status: CREATE TABLE in 0.046 seconds
+[0m01:10:32.504969 [debug] [Thread-1 (]: Using postgres connection "seed.data_project.raw_data"
+[0m01:10:32.506520 [debug] [Thread-1 (]: On seed.data_project.raw_data: 
+          insert into "airflow"."public"."raw_data" (inc_business_service, inc_category, inc_number, inc_priority, inc_sla_due, inc_sys_created_on, inc_resolved_at, inc_assigned_to, inc_state, inc_cmdb_ci, inc_caller_id, inc_short_description, inc_assignment_group, inc_close_code, inc_close_notes) values
+          (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s),(%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s),(%s,%s,...
+[0m01:10:33.091004 [debug] [Thread-1 (]: SQL status: INSERT 0 4999 in 0.583 seconds
+[0m01:10:33.107732 [debug] [Thread-1 (]: Writing runtime SQL for node "seed.data_project.raw_data"
+[0m01:10:33.298843 [debug] [Thread-1 (]: On seed.data_project.raw_data: COMMIT
+[0m01:10:33.300410 [debug] [Thread-1 (]: Using postgres connection "seed.data_project.raw_data"
+[0m01:10:33.301820 [debug] [Thread-1 (]: On seed.data_project.raw_data: COMMIT
+[0m01:10:33.309793 [debug] [Thread-1 (]: SQL status: COMMIT in 0.007 seconds
+[0m01:10:33.316462 [debug] [Thread-1 (]: On seed.data_project.raw_data: Close
+[0m01:10:33.324169 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '84350185-4199-453b-b8f7-d4d44bdaf913', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223E83F2390>]}
+[0m01:10:33.325712 [info ] [Thread-1 (]: 1 of 1 OK loaded seed file public.raw_data ..................................... [[32mINSERT 4999[0m in 25.13s]
+[0m01:10:33.327976 [debug] [Thread-1 (]: Finished running node seed.data_project.raw_data
+[0m01:10:33.331120 [debug] [MainThread]: Using postgres connection "master"
+[0m01:10:33.332466 [debug] [MainThread]: On master: BEGIN
+[0m01:10:33.333214 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m01:10:33.383495 [debug] [MainThread]: SQL status: BEGIN in 0.050 seconds
+[0m01:10:33.385187 [debug] [MainThread]: On master: COMMIT
+[0m01:10:33.386088 [debug] [MainThread]: Using postgres connection "master"
+[0m01:10:33.386826 [debug] [MainThread]: On master: COMMIT
+[0m01:10:33.389653 [debug] [MainThread]: SQL status: COMMIT in 0.002 seconds
+[0m01:10:33.390514 [debug] [MainThread]: On master: Close
+[0m01:10:33.391736 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m01:10:33.393017 [debug] [MainThread]: Connection 'list_airflow' was properly closed.
+[0m01:10:33.393867 [debug] [MainThread]: Connection 'list_airflow_public' was properly closed.
+[0m01:10:33.394540 [debug] [MainThread]: Connection 'seed.data_project.raw_data' was properly closed.
+[0m01:10:33.395310 [info ] [MainThread]: 
+[0m01:10:33.396553 [info ] [MainThread]: Finished running 1 seed in 0 hours 0 minutes and 26.03 seconds (26.03s).
+[0m01:10:33.399114 [debug] [MainThread]: Command end result
+[0m01:10:33.464597 [debug] [MainThread]: Wrote artifact WritableManifest to D:\data-orchestration-project\dbt\target\manifest.json
+[0m01:10:33.471621 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\data-orchestration-project\dbt\target\semantic_manifest.json
+[0m01:10:33.494083 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\data-orchestration-project\dbt\target\run_results.json
+[0m01:10:33.495554 [info ] [MainThread]: 
+[0m01:10:33.497191 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m01:10:33.498853 [info ] [MainThread]: 
+[0m01:10:33.500878 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m01:10:33.506342 [debug] [MainThread]: Command `dbt seed` succeeded at 01:10:33.505538 after 29.82 seconds
+[0m01:10:33.507901 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223E7F95440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223E2487750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223E87544B0>]}
+[0m01:10:33.509221 [debug] [MainThread]: Flushing usage events
+[0m01:10:35.797362 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:10:46.569382 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C3862B7770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C383BB0410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C3880FC690>]}
+
+
+============================== 01:10:46.580138 | a849ed85-d4e1-4b55-8c8f-f2c8150dc4ea ==============================
+[0m01:10:46.580138 [info ] [MainThread]: Running with dbt=1.10.9
+[0m01:10:46.581884 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'profiles_dir': 'D:\\data-orchestration-project\\dbt', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt run', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'False', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'quiet': 'False', 'log_path': 'D:\\data-orchestration-project\\dbt\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m01:10:47.166941 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'a849ed85-d4e1-4b55-8c8f-f2c8150dc4ea', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C386A416E0>]}
+[0m01:10:47.376249 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'a849ed85-d4e1-4b55-8c8f-f2c8150dc4ea', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C387D5BCE0>]}
+[0m01:10:47.379726 [info ] [MainThread]: Registered adapter: postgres=1.9.0
+[0m01:10:48.218748 [debug] [MainThread]: checksum: 6543b8b248ceda473ef0d611849d5d909085b6b714afa9b515e9635faea7af23, vars: {}, profile: , target: , version: 1.10.9
+[0m01:10:48.639036 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m01:10:48.639918 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m01:10:48.748859 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'a849ed85-d4e1-4b55-8c8f-f2c8150dc4ea', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C388961350>]}
+[0m01:10:48.955519 [debug] [MainThread]: Wrote artifact WritableManifest to D:\data-orchestration-project\dbt\target\manifest.json
+[0m01:10:48.962016 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\data-orchestration-project\dbt\target\semantic_manifest.json
+[0m01:10:49.028807 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'a849ed85-d4e1-4b55-8c8f-f2c8150dc4ea', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C3889676B0>]}
+[0m01:10:49.030380 [info ] [MainThread]: Found 1 model, 1 seed, 434 macros
+[0m01:10:49.031991 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'a849ed85-d4e1-4b55-8c8f-f2c8150dc4ea', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C3880F3A10>]}
+[0m01:10:49.038355 [info ] [MainThread]: 
+[0m01:10:49.040880 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m01:10:49.042647 [info ] [MainThread]: 
+[0m01:10:49.044657 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m01:10:49.049020 [debug] [ThreadPool]: Acquiring new postgres connection 'list_airflow'
+[0m01:10:49.355400 [debug] [ThreadPool]: Using postgres connection "list_airflow"
+[0m01:10:49.356755 [debug] [ThreadPool]: On list_airflow: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "list_airflow"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m01:10:49.357833 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:10:49.426053 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.068 seconds
+[0m01:10:49.429310 [debug] [ThreadPool]: On list_airflow: Close
+[0m01:10:49.440149 [debug] [ThreadPool]: Acquiring new postgres connection 'list_airflow_public'
+[0m01:10:49.460992 [debug] [ThreadPool]: Using postgres connection "list_airflow_public"
+[0m01:10:49.462225 [debug] [ThreadPool]: On list_airflow_public: BEGIN
+[0m01:10:49.463267 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:10:49.514750 [debug] [ThreadPool]: SQL status: BEGIN in 0.051 seconds
+[0m01:10:49.515515 [debug] [ThreadPool]: Using postgres connection "list_airflow_public"
+[0m01:10:49.516149 [debug] [ThreadPool]: On list_airflow_public: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "list_airflow_public"} */
+select
+      'airflow' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'airflow' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'airflow' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m01:10:49.523968 [debug] [ThreadPool]: SQL status: SELECT 44 in 0.007 seconds
+[0m01:10:49.527182 [debug] [ThreadPool]: On list_airflow_public: ROLLBACK
+[0m01:10:49.529314 [debug] [ThreadPool]: On list_airflow_public: Close
+[0m01:10:49.554472 [debug] [MainThread]: Using postgres connection "master"
+[0m01:10:49.555377 [debug] [MainThread]: On master: BEGIN
+[0m01:10:49.556075 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m01:10:49.603223 [debug] [MainThread]: SQL status: BEGIN in 0.047 seconds
+[0m01:10:49.603913 [debug] [MainThread]: Using postgres connection "master"
+[0m01:10:49.604807 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "master"} */
+with relation as (
+        select
+            pg_rewrite.ev_class as class,
+            pg_rewrite.oid as id
+        from pg_rewrite
+    ),
+    class as (
+        select
+            oid as id,
+            relname as name,
+            relnamespace as schema,
+            relkind as kind
+        from pg_class
+    ),
+    dependency as (
+        select distinct
+            pg_depend.objid as id,
+            pg_depend.refobjid as ref
+        from pg_depend
+    ),
+    schema as (
+        select
+            pg_namespace.oid as id,
+            pg_namespace.nspname as name
+        from pg_namespace
+        where nspname != 'information_schema' and nspname not like 'pg\_%'
+    ),
+    referenced as (
+        select
+            relation.id AS id,
+            referenced_class.name ,
+            referenced_class.schema ,
+            referenced_class.kind
+        from relation
+        join class as referenced_class on relation.class=referenced_class.id
+        where referenced_class.kind in ('r', 'v', 'm')
+    ),
+    relationships as (
+        select
+            referenced.name as referenced_name,
+            referenced.schema as referenced_schema_id,
+            dependent_class.name as dependent_name,
+            dependent_class.schema as dependent_schema_id,
+            referenced.kind as kind
+        from referenced
+        join dependency on referenced.id=dependency.id
+        join class as dependent_class on dependency.ref=dependent_class.id
+        where
+            (referenced.name != dependent_class.name or
+             referenced.schema != dependent_class.schema)
+    )
+
+    select
+        referenced_schema.name as referenced_schema,
+        relationships.referenced_name as referenced_name,
+        dependent_schema.name as dependent_schema,
+        relationships.dependent_name as dependent_name
+    from relationships
+    join schema as dependent_schema on relationships.dependent_schema_id=dependent_schema.id
+    join schema as referenced_schema on relationships.referenced_schema_id=referenced_schema.id
+    group by referenced_schema, referenced_name, dependent_schema, dependent_name
+    order by referenced_schema, referenced_name, dependent_schema, dependent_name;
+[0m01:10:49.649021 [debug] [MainThread]: SQL status: SELECT 0 in 0.043 seconds
+[0m01:10:49.651871 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'a849ed85-d4e1-4b55-8c8f-f2c8150dc4ea', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C388FC32B0>]}
+[0m01:10:49.652926 [debug] [MainThread]: On master: ROLLBACK
+[0m01:10:49.655680 [debug] [MainThread]: Using postgres connection "master"
+[0m01:10:49.656482 [debug] [MainThread]: On master: BEGIN
+[0m01:10:49.660779 [debug] [MainThread]: SQL status: BEGIN in 0.003 seconds
+[0m01:10:49.661736 [debug] [MainThread]: On master: COMMIT
+[0m01:10:49.662588 [debug] [MainThread]: Using postgres connection "master"
+[0m01:10:49.663343 [debug] [MainThread]: On master: COMMIT
+[0m01:10:49.666072 [debug] [MainThread]: SQL status: COMMIT in 0.002 seconds
+[0m01:10:49.666933 [debug] [MainThread]: On master: Close
+[0m01:10:49.677012 [debug] [Thread-1 (]: Began running node model.data_project.transformation
+[0m01:10:49.678678 [info ] [Thread-1 (]: 1 of 1 START sql view model public.transformation .............................. [RUN]
+[0m01:10:49.680493 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.data_project.transformation'
+[0m01:10:49.681577 [debug] [Thread-1 (]: Began compiling node model.data_project.transformation
+[0m01:10:49.699399 [debug] [Thread-1 (]: Writing injected SQL for node "model.data_project.transformation"
+[0m01:10:49.701482 [debug] [Thread-1 (]: Began executing node model.data_project.transformation
+[0m01:10:49.823104 [debug] [Thread-1 (]: Writing runtime sql for node "model.data_project.transformation"
+[0m01:10:49.825979 [debug] [Thread-1 (]: Using postgres connection "model.data_project.transformation"
+[0m01:10:49.827486 [debug] [Thread-1 (]: On model.data_project.transformation: BEGIN
+[0m01:10:49.828765 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m01:10:49.876209 [debug] [Thread-1 (]: SQL status: BEGIN in 0.048 seconds
+[0m01:10:49.877153 [debug] [Thread-1 (]: Using postgres connection "model.data_project.transformation"
+[0m01:10:49.878086 [debug] [Thread-1 (]: On model.data_project.transformation: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "node_id": "model.data_project.transformation"} */
+
+  create view "airflow"."public"."transformation__dbt_tmp"
+    
+    
+  as (
+    SELECT * FROM "airflow"."public"."raw_data"
+  );
+[0m01:10:49.899677 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.021 seconds
+[0m01:10:49.914485 [debug] [Thread-1 (]: Using postgres connection "model.data_project.transformation"
+[0m01:10:49.915572 [debug] [Thread-1 (]: On model.data_project.transformation: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "node_id": "model.data_project.transformation"} */
+alter table "airflow"."public"."transformation__dbt_tmp" rename to "transformation"
+[0m01:10:49.921521 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.005 seconds
+[0m01:10:49.959468 [debug] [Thread-1 (]: On model.data_project.transformation: COMMIT
+[0m01:10:49.960520 [debug] [Thread-1 (]: Using postgres connection "model.data_project.transformation"
+[0m01:10:49.961392 [debug] [Thread-1 (]: On model.data_project.transformation: COMMIT
+[0m01:10:49.969014 [debug] [Thread-1 (]: SQL status: COMMIT in 0.007 seconds
+[0m01:10:49.983598 [debug] [Thread-1 (]: Applying DROP to: "airflow"."public"."transformation__dbt_backup"
+[0m01:10:50.002160 [debug] [Thread-1 (]: Using postgres connection "model.data_project.transformation"
+[0m01:10:50.003678 [debug] [Thread-1 (]: On model.data_project.transformation: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "node_id": "model.data_project.transformation"} */
+drop view if exists "airflow"."public"."transformation__dbt_backup" cascade
+[0m01:10:50.012230 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.007 seconds
+[0m01:10:50.018085 [debug] [Thread-1 (]: On model.data_project.transformation: Close
+[0m01:10:50.023911 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'a849ed85-d4e1-4b55-8c8f-f2c8150dc4ea', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C38901D610>]}
+[0m01:10:50.025850 [info ] [Thread-1 (]: 1 of 1 OK created sql view model public.transformation ......................... [[32mCREATE VIEW[0m in 0.34s]
+[0m01:10:50.027612 [debug] [Thread-1 (]: Finished running node model.data_project.transformation
+[0m01:10:50.030800 [debug] [MainThread]: Using postgres connection "master"
+[0m01:10:50.032071 [debug] [MainThread]: On master: BEGIN
+[0m01:10:50.033599 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m01:10:50.088533 [debug] [MainThread]: SQL status: BEGIN in 0.055 seconds
+[0m01:10:50.089559 [debug] [MainThread]: On master: COMMIT
+[0m01:10:50.090409 [debug] [MainThread]: Using postgres connection "master"
+[0m01:10:50.091184 [debug] [MainThread]: On master: COMMIT
+[0m01:10:50.094094 [debug] [MainThread]: SQL status: COMMIT in 0.002 seconds
+[0m01:10:50.095121 [debug] [MainThread]: On master: Close
+[0m01:10:50.096279 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m01:10:50.097270 [debug] [MainThread]: Connection 'list_airflow' was properly closed.
+[0m01:10:50.097996 [debug] [MainThread]: Connection 'list_airflow_public' was properly closed.
+[0m01:10:50.098665 [debug] [MainThread]: Connection 'model.data_project.transformation' was properly closed.
+[0m01:10:50.099428 [info ] [MainThread]: 
+[0m01:10:50.100763 [info ] [MainThread]: Finished running 1 view model in 0 hours 0 minutes and 1.06 seconds (1.06s).
+[0m01:10:50.103822 [debug] [MainThread]: Command end result
+[0m01:10:50.178971 [debug] [MainThread]: Wrote artifact WritableManifest to D:\data-orchestration-project\dbt\target\manifest.json
+[0m01:10:50.185899 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\data-orchestration-project\dbt\target\semantic_manifest.json
+[0m01:10:50.201648 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\data-orchestration-project\dbt\target\run_results.json
+[0m01:10:50.203183 [info ] [MainThread]: 
+[0m01:10:50.205007 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m01:10:50.206757 [info ] [MainThread]: 
+[0m01:10:50.208970 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m01:10:50.212274 [debug] [MainThread]: Command `dbt run` succeeded at 01:10:50.211942 after 3.99 seconds
+[0m01:10:50.213715 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C389198940>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C388E23E30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C388E23D90>]}
+[0m01:10:50.214575 [debug] [MainThread]: Flushing usage events
+[0m01:10:52.733480 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:13:17.942560 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C4372B3770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C434BB0410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C4390FCA50>]}
+
+
+============================== 01:13:17.953391 | 7d7abcd4-e92b-4a40-9b34-79d1f822bdce ==============================
+[0m01:13:17.953391 [info ] [MainThread]: Running with dbt=1.10.9
+[0m01:13:17.955114 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt docs generate', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'empty': 'None', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'D:\\data-orchestration-project\\dbt\\logs', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': 'D:\\data-orchestration-project\\dbt'}
+[0m01:13:18.540866 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7d7abcd4-e92b-4a40-9b34-79d1f822bdce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C437A456E0>]}
+[0m01:13:18.719113 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '7d7abcd4-e92b-4a40-9b34-79d1f822bdce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C438D5FCE0>]}
+[0m01:13:18.721774 [info ] [MainThread]: Registered adapter: postgres=1.9.0
+[0m01:13:19.588431 [debug] [MainThread]: checksum: 6543b8b248ceda473ef0d611849d5d909085b6b714afa9b515e9635faea7af23, vars: {}, profile: , target: , version: 1.10.9
+[0m01:13:20.068143 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 0 files changed.
+[0m01:13:20.069658 [debug] [MainThread]: Partial parsing: added file: data_project://models\transformation.yml
+[0m01:13:20.510236 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '7d7abcd4-e92b-4a40-9b34-79d1f822bdce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C43985D050>]}
+[0m01:13:20.653930 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '7d7abcd4-e92b-4a40-9b34-79d1f822bdce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C439DB87D0>]}
+[0m01:13:20.657804 [info ] [MainThread]: Found 1 model, 1 seed, 434 macros
+[0m01:13:20.659319 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7d7abcd4-e92b-4a40-9b34-79d1f822bdce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C439CBC4B0>]}
+[0m01:13:20.665362 [info ] [MainThread]: 
+[0m01:13:20.667562 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m01:13:20.668995 [info ] [MainThread]: 
+[0m01:13:20.671152 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m01:13:20.685790 [debug] [ThreadPool]: Acquiring new postgres connection 'list_airflow_public'
+[0m01:13:20.913354 [debug] [ThreadPool]: Using postgres connection "list_airflow_public"
+[0m01:13:20.914287 [debug] [ThreadPool]: On list_airflow_public: BEGIN
+[0m01:13:20.915013 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:13:20.989817 [debug] [ThreadPool]: SQL status: BEGIN in 0.075 seconds
+[0m01:13:20.990758 [debug] [ThreadPool]: Using postgres connection "list_airflow_public"
+[0m01:13:20.991603 [debug] [ThreadPool]: On list_airflow_public: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "list_airflow_public"} */
+select
+      'airflow' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'airflow' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'airflow' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m01:13:21.003857 [debug] [ThreadPool]: SQL status: SELECT 45 in 0.011 seconds
+[0m01:13:21.008708 [debug] [ThreadPool]: On list_airflow_public: ROLLBACK
+[0m01:13:21.011459 [debug] [ThreadPool]: On list_airflow_public: Close
+[0m01:13:21.051170 [debug] [MainThread]: Using postgres connection "master"
+[0m01:13:21.052362 [debug] [MainThread]: On master: BEGIN
+[0m01:13:21.053422 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m01:13:21.094033 [debug] [MainThread]: SQL status: BEGIN in 0.041 seconds
+[0m01:13:21.094634 [debug] [MainThread]: Using postgres connection "master"
+[0m01:13:21.095306 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "master"} */
+with relation as (
+        select
+            pg_rewrite.ev_class as class,
+            pg_rewrite.oid as id
+        from pg_rewrite
+    ),
+    class as (
+        select
+            oid as id,
+            relname as name,
+            relnamespace as schema,
+            relkind as kind
+        from pg_class
+    ),
+    dependency as (
+        select distinct
+            pg_depend.objid as id,
+            pg_depend.refobjid as ref
+        from pg_depend
+    ),
+    schema as (
+        select
+            pg_namespace.oid as id,
+            pg_namespace.nspname as name
+        from pg_namespace
+        where nspname != 'information_schema' and nspname not like 'pg\_%'
+    ),
+    referenced as (
+        select
+            relation.id AS id,
+            referenced_class.name ,
+            referenced_class.schema ,
+            referenced_class.kind
+        from relation
+        join class as referenced_class on relation.class=referenced_class.id
+        where referenced_class.kind in ('r', 'v', 'm')
+    ),
+    relationships as (
+        select
+            referenced.name as referenced_name,
+            referenced.schema as referenced_schema_id,
+            dependent_class.name as dependent_name,
+            dependent_class.schema as dependent_schema_id,
+            referenced.kind as kind
+        from referenced
+        join dependency on referenced.id=dependency.id
+        join class as dependent_class on dependency.ref=dependent_class.id
+        where
+            (referenced.name != dependent_class.name or
+             referenced.schema != dependent_class.schema)
+    )
+
+    select
+        referenced_schema.name as referenced_schema,
+        relationships.referenced_name as referenced_name,
+        dependent_schema.name as dependent_schema,
+        relationships.dependent_name as dependent_name
+    from relationships
+    join schema as dependent_schema on relationships.dependent_schema_id=dependent_schema.id
+    join schema as referenced_schema on relationships.referenced_schema_id=referenced_schema.id
+    group by referenced_schema, referenced_name, dependent_schema, dependent_name
+    order by referenced_schema, referenced_name, dependent_schema, dependent_name;
+[0m01:13:21.127667 [debug] [MainThread]: SQL status: SELECT 1 in 0.032 seconds
+[0m01:13:21.130435 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '7d7abcd4-e92b-4a40-9b34-79d1f822bdce', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C439FC7790>]}
+[0m01:13:21.131210 [debug] [MainThread]: On master: ROLLBACK
+[0m01:13:21.133414 [debug] [MainThread]: On master: Close
+[0m01:13:21.142187 [debug] [Thread-1 (]: Began running node seed.data_project.raw_data
+[0m01:13:21.143544 [debug] [Thread-1 (]: Acquiring new postgres connection 'seed.data_project.raw_data'
+[0m01:13:21.144265 [debug] [Thread-1 (]: Began compiling node seed.data_project.raw_data
+[0m01:13:21.159055 [debug] [Thread-1 (]: Began executing node seed.data_project.raw_data
+[0m01:13:21.160968 [debug] [Thread-1 (]: Finished running node seed.data_project.raw_data
+[0m01:13:21.162704 [debug] [Thread-1 (]: Began running node model.data_project.transformation
+[0m01:13:21.163717 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly seed.data_project.raw_data, now model.data_project.transformation)
+[0m01:13:21.164637 [debug] [Thread-1 (]: Began compiling node model.data_project.transformation
+[0m01:13:21.170644 [debug] [Thread-1 (]: Writing injected SQL for node "model.data_project.transformation"
+[0m01:13:21.172898 [debug] [Thread-1 (]: Began executing node model.data_project.transformation
+[0m01:13:21.175226 [debug] [Thread-1 (]: Finished running node model.data_project.transformation
+[0m01:13:21.177642 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m01:13:21.178369 [debug] [MainThread]: Connection 'list_airflow_public' was properly closed.
+[0m01:13:21.179037 [debug] [MainThread]: Connection 'model.data_project.transformation' was properly closed.
+[0m01:13:21.181002 [debug] [MainThread]: Command end result
+[0m01:13:21.495167 [debug] [MainThread]: Wrote artifact WritableManifest to D:\data-orchestration-project\dbt\target\manifest.json
+[0m01:13:21.501523 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\data-orchestration-project\dbt\target\semantic_manifest.json
+[0m01:13:21.522541 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\data-orchestration-project\dbt\target\run_results.json
+[0m01:13:23.115675 [debug] [MainThread]: Acquiring new postgres connection 'generate_catalog'
+[0m01:13:23.117320 [info ] [MainThread]: Building catalog
+[0m01:13:23.139631 [debug] [ThreadPool]: Acquiring new postgres connection 'airflow.information_schema'
+[0m01:13:23.157727 [debug] [ThreadPool]: Using postgres connection "airflow.information_schema"
+[0m01:13:23.158643 [debug] [ThreadPool]: On airflow.information_schema: BEGIN
+[0m01:13:23.159400 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m01:13:23.210996 [debug] [ThreadPool]: SQL status: BEGIN in 0.052 seconds
+[0m01:13:23.211675 [debug] [ThreadPool]: Using postgres connection "airflow.information_schema"
+[0m01:13:23.212303 [debug] [ThreadPool]: On airflow.information_schema: /* {"app": "dbt", "dbt_version": "1.10.9", "profile_name": "default", "target_name": "dev", "connection_name": "airflow.information_schema"} */
+
+    
+    
+
+    select
+        'airflow' as table_database,
+        sch.nspname as table_schema,
+        tbl.relname as table_name,
+        case tbl.relkind
+            when 'v' then 'VIEW'
+            when 'm' then 'MATERIALIZED VIEW'
+            else 'BASE TABLE'
+        end as table_type,
+        tbl_desc.description as table_comment,
+        col.attname as column_name,
+        col.attnum as column_index,
+        pg_catalog.format_type(col.atttypid, col.atttypmod) as column_type,
+        col_desc.description as column_comment,
+        pg_get_userbyid(tbl.relowner) as table_owner
+
+    from pg_catalog.pg_namespace sch
+    join pg_catalog.pg_class tbl on tbl.relnamespace = sch.oid
+    join pg_catalog.pg_attribute col on col.attrelid = tbl.oid
+    left outer join pg_catalog.pg_description tbl_desc on (tbl_desc.objoid = tbl.oid and tbl_desc.objsubid = 0)
+    left outer join pg_catalog.pg_description col_desc on (col_desc.objoid = tbl.oid and col_desc.objsubid = col.attnum)
+    where ((upper(sch.nspname) = upper('public') and
+           upper(tbl.relname) = upper('raw_data')) or (upper(sch.nspname) = upper('public') and
+           upper(tbl.relname) = upper('transformation')))
+      and not pg_is_other_temp_schema(sch.oid) -- not a temporary schema belonging to another session
+      and tbl.relpersistence in ('p', 'u') -- [p]ermanent table or [u]nlogged table. Exclude [t]emporary tables
+      and tbl.relkind in ('r', 'v', 'f', 'p', 'm') -- o[r]dinary table, [v]iew, [f]oreign table, [p]artitioned table, [m]aterialized view. Other values are [i]ndex, [S]equence, [c]omposite type, [t]OAST table
+      and col.attnum > 0 -- negative numbers are used for system columns such as oid
+      and not col.attisdropped -- column as not been dropped
+
+    order by
+        sch.nspname,
+        tbl.relname,
+        col.attnum
+[0m01:13:23.249992 [debug] [ThreadPool]: SQL status: SELECT 30 in 0.037 seconds
+[0m01:13:23.254814 [debug] [ThreadPool]: On airflow.information_schema: ROLLBACK
+[0m01:13:23.256784 [debug] [ThreadPool]: On airflow.information_schema: Close
+[0m01:13:23.418360 [debug] [MainThread]: Wrote artifact CatalogArtifact to D:\data-orchestration-project\dbt\target\catalog.json
+[0m01:13:23.464037 [debug] [MainThread]: Wrote artifact WritableManifest to D:\data-orchestration-project\dbt\target\manifest.json
+[0m01:13:23.469191 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\data-orchestration-project\dbt\target\semantic_manifest.json
+[0m01:13:23.470130 [info ] [MainThread]: Catalog written to D:\data-orchestration-project\dbt\target\catalog.json
+[0m01:13:23.473147 [debug] [MainThread]: Command `dbt docs generate` succeeded at 01:13:23.472696 after 5.95 seconds
+[0m01:13:23.474405 [debug] [MainThread]: Connection 'generate_catalog' was properly closed.
+[0m01:13:23.475085 [debug] [MainThread]: Connection 'airflow.information_schema' was properly closed.
+[0m01:13:23.475852 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C438DE4F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C439DAF490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C43A215B20>]}
+[0m01:13:23.477514 [debug] [MainThread]: Flushing usage events
+[0m01:13:25.778080 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:13:45.256736 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A7D5B7770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A7C0B0410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A7F3FCA50>]}
+
+
+============================== 01:13:45.267327 | 26b58661-8899-403b-b5df-87296abff91e ==============================
+[0m01:13:45.267327 [info ] [MainThread]: Running with dbt=1.10.9
+[0m01:13:45.269175 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt docs serve', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'empty': 'None', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_path': 'D:\\data-orchestration-project\\dbt\\logs', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': 'D:\\data-orchestration-project\\dbt'}
+[0m01:13:45.895408 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '26b58661-8899-403b-b5df-87296abff91e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A7DF456E0>]}
+[0m01:13:46.112062 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '26b58661-8899-403b-b5df-87296abff91e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023A7F25FDF0>]}

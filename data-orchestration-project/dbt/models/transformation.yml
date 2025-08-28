@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: transformation
+    description: "A view built from raw_data seed for downstream analysis"
+    columns:
+      - name: id
+        description: "Unique identifier for each record"
+      - name: created_at
+        description: "Timestamp of record creation"
